@@ -169,6 +169,14 @@ Everything shown so far, with the test behind each item, is in
 Not published yet. It will be published in this repository, with the tests behind every
 capability listed above.
 
+## Wayfarer in action
+
+An unattended, recorded demo with captions, about eight minutes. Two fresh computers are installed from the Wayfarer ISO side by side. The laptop starts a Nexus, and the user uses it the ordinary way: a dark theme, fastfetch with dnf, KCalc from Flathub, uv and a uv tool. Then he adopts it all. The desktop joins by the laptop's address and boots into the same environment without being set up. Changes then go both ways: sl adopted on the laptop reaches the desktop, figlet adopted on the desktop reaches the laptop, and both machines end side by side with identical results. No server or cloud is involved; the laptop hosts everything.
+
+https://github.com/user-attachments/assets/c71c3db8-d746-4319-9e0e-4eda0266adcf
+
+
+
 ## License
 
 The documentation and the demo video are licensed under
