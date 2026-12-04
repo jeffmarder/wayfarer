@@ -35,7 +35,9 @@ image of Fedora KDE.
 
 ## Wayfarer in action
 
-An unattended, recorded demo with captions, about eight minutes. Two fresh computers are installed from the Wayfarer ISO side by side. The laptop starts a Nexus, and the user uses it the ordinary way: a dark theme, fastfetch with dnf, KCalc from Flathub, uv and a uv tool. Then he adopts it all. The desktop joins by the laptop's address and boots into the same environment without being set up. Changes then go both ways: sl adopted on the laptop reaches the desktop, figlet adopted on the desktop reaches the laptop, and both machines end side by side with identical results. No server or cloud is involved; the laptop hosts everything.
+Watch an ordinary Fedora desktop become a reproducible computing environment. Applications, development tools and desktop preferences are configured using familiar tools, then adopted into the Nexus. A freshly installed computer joins and inherits that environment, with subsequent changes flowing in both directions. No configuration files to write, no dedicated server and no cloud service.
+
+This eight-minute demonstration was recorded unattended in virtual machines, with captions explaining each step.
 
 https://github.com/user-attachments/assets/c71c3db8-d746-4319-9e0e-4eda0266adcf
 
